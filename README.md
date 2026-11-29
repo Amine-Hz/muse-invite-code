@@ -1,0 +1,29 @@
+# Muse Invite Code IABD26: Get 1 Billion Free Muse Tokens
+
+**Invite code: IABD26**
+
+Join Muse, redeem this code in Settings **within 48 hours of joining**, and we both get 1 billion Muse tokens, per the terms shown on my invite screen.
+
+Remaining uses: **28** (checked 29 November 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
+
+## How to redeem (do this first, right after joining)
+
+The 48 hour clock starts when you create your account, not when you find a code. Copy the code first, join second, redeem in the same session.
+
+1. Join at https://muse.ai/join and finish signing up.
+2. Open Settings right away:
+   - Mobile app: **Settings > Redeem token**
+   - Web: **Settings > General > Usage > Redeem invite code**
+3. Enter **IABD26** exactly, no spaces, and confirm.
+
+The redeem entry disappearing afterwards is expected. Each account can redeem one code, once, and only within its first 48 hours.
+
+## If the code does not work
+
+Check three things: you are still inside 48 hours of joining, you typed the code exactly, and the code still has uses left. Codes are only ever entered inside the official Muse app or on muse.ai, never on a third party site, and never together with your password.
+
+## Longer guide
+
+Step by step with the common mistakes: https://telegra.ph/Muse-Invite-Code-IABD26-How-to-Redeem-It-Within-48-Hours-11-29
+
+Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
