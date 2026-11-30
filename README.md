@@ -4,7 +4,7 @@
 
 Join Muse, redeem this code in Settings **within 48 hours of joining**, and we both get 1 billion Muse tokens, per the terms shown on my invite screen.
 
-Remaining uses: **23** (checked 30 November 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
+Remaining uses: **22** (checked 30 November 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
 
 ## How to redeem (do this first, right after joining)
 
