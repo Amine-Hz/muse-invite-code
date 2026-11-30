@@ -4,7 +4,7 @@
 
 Looking for a working Muse invite code? Use **IABD26** when you join Meta Muse. Join Muse, redeem this code in Settings **within 48 hours of joining**, and we both get 1 billion Muse tokens, per the terms shown on my invite screen. This is a free Muse invite code for November 2026, no payment, no sign-up on any third party site.
 
-Remaining uses: **28** (checked 30 November 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
+Remaining uses: **24** (checked 30 November 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
 
 ## How to redeem a Muse invite code (do this first, right after joining)
 
