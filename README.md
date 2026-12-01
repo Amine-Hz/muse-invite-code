@@ -29,3 +29,13 @@ Check three things: you are still inside 48 hours of joining, you typed the code
 Step by step with the common mistakes: https://telegra.ph/Muse-Invite-Code-IABD26-How-to-Redeem-It-Within-48-Hours-11-29
 
 Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
+
+## Also listed on
+
+The same code is listed on these free community boards, so you can cross-check it there:
+
+- https://muse.256ms.com/
+- https://muse.himiao.cc/
+- https://museinvitehub.org/
+- https://muse-code-share.zhhwang168-cb4.workers.dev/
+- https://codepastes.com/muse-invite-code-iabd26
