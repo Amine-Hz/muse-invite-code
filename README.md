@@ -6,6 +6,8 @@ Join Muse, redeem this code in Settings **within 48 hours of joining**, and we b
 
 Remaining uses: **22** (checked 1 December 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
 
+Live landing page: https://amine-hz.github.io/muse-invite-code/
+
 ## How to redeem (do this first, right after joining)
 
 The 48 hour clock starts when you create your account, not when you find a code. Copy the code first, join second, redeem in the same session.
@@ -30,4 +32,16 @@ Why a code fails, and the 48-hour rule: https://telegra.ph/Muse-Invite-Code-Not-
 
 How many people can use one code: https://telegra.ph/Muse-Invite-Code-Limits-How-Many-People-Can-Use-One-Code-12-02
 
+What 1 billion tokens buys for students: https://telegra.ph/Muse-Invite-Code-for-Students-What-1-Billion-Tokens-Actually-Buys-12-02
+
 Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
+
+## Also listed on
+
+The same code is listed on these free community boards, so you can cross-check it there:
+
+- https://muse.256ms.com/
+- https://muse.himiao.cc/
+- https://museinvitehub.org/
+- https://muse-code-share.zhhwang168-cb4.workers.dev/
+- https://codepastes.com/muse-invite-code-iabd26
