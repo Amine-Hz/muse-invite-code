@@ -36,6 +36,8 @@ What 1 billion tokens buys for students: https://telegra.ph/Muse-Invite-Code-for
 
 A literature-review workflow for researchers: https://telegra.ph/Muse-Invite-Code-for-Researchers-A-Literature-Review-Workflow-That-Makes-the-Bonus-Worth-It-12-02
 
+Running a full application campaign for job seekers: https://telegra.ph/Muse-Invite-Code-for-Job-Seekers-Using-the-Bonus-to-Run-a-Full-Application-Campaign-12-03
+
 Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
 
 ## Also listed on
