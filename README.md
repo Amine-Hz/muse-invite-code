@@ -40,6 +40,8 @@ Running a full application campaign for job seekers: https://telegra.ph/Muse-Inv
 
 Plain guide to the code and the redeem steps: https://telegra.ph/Muse-Invite-Code-12-03
 
+Common questions, answered (is Muse free, how to get a code, why a code fails): https://amine-hz.github.io/muse-invite-code/faq.html
+
 Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
 
 ## Also listed on
