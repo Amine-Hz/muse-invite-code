@@ -44,6 +44,12 @@ December 2026 status check, still working with spots left: https://telegra.ph/Mu
 
 What 1 billion tokens does for writers and creators: https://telegra.ph/Muse-Invite-Code-for-Writers-and-Creators-What-1-Billion-Tokens-Does-for-a-Writing-Workflow-12-04
 
+Muse Invite Code IABD26, the code-first guide (DEV): https://dev.to/aminehz/muse-invite-code-iabd26-212c
+
+Why a code fails, and what I actually use Muse for (DEV guides): https://dev.to/aminehz/muse-invite-code-not-working-the-48-hour-rule-and-every-other-reason-a-code-fails-3kih
+
+A student's first two weeks with Muse, a real user log (DEV): https://dev.to/aminehz/what-i-actually-use-a-personal-ai-agent-for-a-students-first-two-weeks-with-muse-4elp
+
 Common questions, answered (is Muse free, how to get a code, why a code fails): https://amine-hz.github.io/muse-invite-code/faq.html
 
 Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
