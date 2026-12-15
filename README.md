@@ -1,12 +1,15 @@
-# Muse Invite Code IABD26: Get 1 Billion Free Muse Tokens
+# Muse Invite Code K64ZNI: Get 1 Billion Free Muse Tokens
 
-**Invite code: IABD26**
+**Current invite code: K64ZNI**
 
 Join Muse, redeem this code in Settings **within 48 hours of joining**, and we both get 1 billion Muse tokens, per the terms shown on my invite screen.
 
-Remaining uses: **0** (checked 7 December 2026). If this code ever shows as full, any other valid code gives the same bonus. Never pay for an invite code, they are shared for free.
+Remaining uses: **30 of 30** (checked 15 December 2026). Never pay for an invite code, they are shared for free.
+
+> Update, 15 December 2026: the previous code on this page, IABD26, is exhausted (0 uses left, fully redeemed on 7 December 2026). Do not try to redeem IABD26. The current working code is **K64ZNI** above.
 
 Live landing page: https://amine-hz.github.io/muse-invite-code/
+Current code repo: https://github.com/Amine-Hz/muse-invite-code-k64zni
 
 ## How to redeem (do this first, right after joining)
 
@@ -16,7 +19,7 @@ The 48 hour clock starts when you create your account, not when you find a code.
 2. Open Settings right away:
    - Mobile app: **Settings > Redeem token**
    - Web: **Settings > General > Usage > Redeem invite code**
-3. Enter **IABD26** exactly, no spaces, and confirm.
+3. Enter **K64ZNI** exactly, no spaces, and confirm.
 
 The redeem entry disappearing afterwards is expected. Each account can redeem one code, once, and only within its first 48 hours.
 
@@ -32,34 +35,16 @@ Why a code fails, and the 48-hour rule: https://telegra.ph/Muse-Invite-Code-Not-
 
 How many people can use one code: https://telegra.ph/Muse-Invite-Code-Limits-How-Many-People-Can-Use-One-Code-12-02
 
-What 1 billion tokens buys for students: https://telegra.ph/Muse-Invite-Code-for-Students-What-1-Billion-Tokens-Actually-Buys-12-02
-
-A literature-review workflow for researchers: https://telegra.ph/Muse-Invite-Code-for-Researchers-A-Literature-Review-Workflow-That-Makes-the-Bonus-Worth-It-12-02
-
-Running a full application campaign for job seekers: https://telegra.ph/Muse-Invite-Code-for-Job-Seekers-Using-the-Bonus-to-Run-a-Full-Application-Campaign-12-03
-
-Plain guide to the code and the redeem steps: https://telegra.ph/Muse-Invite-Code-12-03
-
-December 2026 status check, still working with spots left: https://telegra.ph/Muse-Invite-Code-December-2026-Still-Working-With-Spots-Left-12-04
-
-What 1 billion tokens does for writers and creators: https://telegra.ph/Muse-Invite-Code-for-Writers-and-Creators-What-1-Billion-Tokens-Does-for-a-Writing-Workflow-12-04
-
-Muse Invite Code IABD26, the code-first guide (DEV): https://dev.to/aminehz/muse-invite-code-iabd26-212c
-
-Why a code fails, and what I actually use Muse for (DEV guides): https://dev.to/aminehz/muse-invite-code-not-working-the-48-hour-rule-and-every-other-reason-a-code-fails-3kih
-
-A student's first two weeks with Muse, a real user log (DEV): https://dev.to/aminehz/what-i-actually-use-a-personal-ai-agent-for-a-students-first-two-weeks-with-muse-4elp
-
 Common questions, answered (is Muse free, how to get a code, why a code fails): https://amine-hz.github.io/muse-invite-code/faq.html
 
-Disclosure: IABD26 is my personal referral code, so I receive the same bonus when you redeem it.
+Disclosure: K64ZNI is my personal referral code, so I receive the same bonus when you redeem it. IABD26 was my previous code and is now exhausted.
 
 ## Also listed on
 
-The same code is listed on these free community boards, so you can cross-check it there:
+The current code K64ZNI is listed on these free community boards, so you can cross-check it there:
 
 - https://muse.256ms.com/
 - https://muse.himiao.cc/
 - https://museinvitehub.org/
 - https://muse-code-share.zhhwang168-cb4.workers.dev/
-- https://codepastes.com/muse-invite-code-iabd26
+- https://codepastes.com/muse-invite-code-k64zni
