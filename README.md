@@ -4,7 +4,7 @@
 
 Join Muse, redeem this code in Settings **within 48 hours of joining**, and we both get 1 billion Muse tokens, per the terms shown on my invite screen.
 
-Remaining uses: **18 of 30** (checked 17 December 2026). Never pay for an invite code, they are shared for free.
+Remaining uses: **17 of 30** (checked 17 December 2026). Never pay for an invite code, they are shared for free.
 
 > Update, 15 December 2026: the previous code on this page, IABD26, is exhausted (0 uses left, fully redeemed on 7 December 2026). Do not try to redeem IABD26. The current working code is **K64ZNI** above.
 
