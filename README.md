@@ -9,6 +9,7 @@ Remaining uses: **13 of 30** (checked 18 December 2026). Never pay for an invite
 > Update, 15 December 2026: the previous code on this page, IABD26, is exhausted (0 uses left, fully redeemed on 7 December 2026). Do not try to redeem IABD26. The current working code is **K64ZNI** above.
 
 Live landing page: https://amine-hz.github.io/muse-invite-code/
+Current code landing page: https://amine-hz.github.io/muse-invite-code-k64zni/
 Current code repo: https://github.com/Amine-Hz/muse-invite-code-k64zni
 
 ## How to redeem (do this first, right after joining)
